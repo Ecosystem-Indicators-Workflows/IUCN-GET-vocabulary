@@ -44,7 +44,7 @@ This [repository](https://github.com/Ecosystem-Indicators-Workflows/IUCN-GET-voc
 
 ### Rule 5. ✅ Assign a unique and persistent identifier to (a) the vocabulary and (b) each term in the vocabulary
 
-We registered the permanent ID [w3id.org/iucn-get](https://w3id.org/iucn-get/) for this vocabulary.
+We registered the permanent ID  [w3id.org/iucn-get/IUCNEcosystemTypology](https://w3id.org/iucn-get/IUCNEcosystemTypology) for this vocabulary.
 
 ### Rule 6. ✅ Create machine readable representations of the vocabulary terms
 
